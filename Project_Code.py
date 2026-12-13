@@ -258,8 +258,8 @@ class BudgetTracker:
 
         budget_list = everything[0].strip().split(",")
 
-        for set in budget_list[0:(len(budget_list) - 2)]:
-            set = set.split(":")
+        for i in range(len(budget_list) - 1):
+            set = budget_list[i].split(":")
             self.budget_limits[set[0]] = set[1]
 
         for i in range(1, len(everything)):
