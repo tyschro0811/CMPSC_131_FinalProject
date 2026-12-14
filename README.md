@@ -1,7 +1,7 @@
 # CMPSC_131_FinalProject
 Final Project for the course CMPSC_131: Intro to Programming
 
-The program here runs and annual budget tracker. Upon initialization, (running the file) it will present you with a series of options. 
+The program here runs an annual budget tracker. Upon initialization (running the program), you will be presented with a series of options. 
 It is important to note that all of these selections are accessed and run through the class BudgetTracker(), and some of them will also rely on a separate class called Transactions().
 
 Option "1" allows you to load transactions from a predetermined file, which in this case in the file transactions.txt, also within this repository. The program will go through each of the lines in the file and turn each line into a list of lists, with each secondary list having the components of each transaction (amount, date, category, etc.). 
