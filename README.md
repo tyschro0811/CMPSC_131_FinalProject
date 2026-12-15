@@ -27,3 +27,11 @@ Option "10" will save the current self.transactions list and self.budget_limits 
 Option "11" will take a file that has been saved with the format described above and load it, putting all of the transactions into self.transactions and all of the limits into self.budget_limits. 
 
 Option "12" will simply print a message and close the program. 
+
+Known Limitations:
+
+This program is not comprehensive. It is not best suited for tracking spending across multiple years. There are multiple shortcomings such as the two-pointer search for a sum of zero in the refund command and one specific way you can enter a non-number for a purchase amount (----)(everything else will be rejected). These should be avoided. Additionally, the formatting of the matrix will be destroyed should a number that is too large, be entered, so try and take that into account. 
+
+Save File Format:
+
+As previously stated, once a current state is saved, a new file of the users choice of name will be created and its first row will be an ordered list of the budget limit (category:limit,category:limit,). All the rest of the rows will be lines containing transactions, with one transaction per line in the format date,description,category,amount (all as one string).
