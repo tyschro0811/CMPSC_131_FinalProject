@@ -2,7 +2,7 @@
 Final Project for the course CMPSC_131: Intro to Programming
 
 The program here runs an annual budget tracker. Upon initialization (running the program), you will be presented with a series of options. 
-It is important to note that all of these selections are accessed and run through the class BudgetTracker(), and some of them will also rely on a separate class called Transactions().
+It is important to note that all of these selections are accessed and run through the class BudgetTracker(), and some of them will also rely on a separate class called Transactions(). Responding to the prompt by entering one of the following numbers will result in that specific program being run. Once it has run its course, it will repeat the prompt for the next task. Pressing "12" will end the program and close the loop.
 
 Option "1" allows you to load transactions from a predetermined file, which in this case in the file transactions.txt, also within this repository. The program will go through each of the lines in the file and turn each line into a list of lists, with each secondary list having the components of each transaction (amount, date, category, etc.). 
 
@@ -30,7 +30,7 @@ Option "12" will simply print a message and close the program.
 
 Known Limitations:
 
-This program is not comprehensive. It is not best suited for tracking spending across multiple years. There are multiple shortcomings such as the two-pointer search for a sum of zero in the refund command and one specific way you can enter a non-number for a purchase amount (----)(everything else will be rejected). These should be avoided. Additionally, the formatting of the matrix will be destroyed should a number that is too large, be entered, so try and take that into account. 
+This program is not comprehensive. It is not best suited for tracking spending across multiple years. There are multiple shortcomings such as the two-pointer search for a sum of zero in the refund command and one specific way you can enter a non-number for a purchase amount (----)(everything else will be rejected). These should be avoided. Additionally, the formatting of the matrix will be destroyed should a number that is too large be entered, so try and take that into account. 
 
 Save File Format:
 
