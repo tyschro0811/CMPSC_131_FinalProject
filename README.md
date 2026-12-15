@@ -34,4 +34,4 @@ This program is not comprehensive. It is not best suited for tracking spending a
 
 Save File Format:
 
-As previously stated, once a current state is saved, a new file of the users choice of name will be created and its first row will be an ordered list of the budget limit (category:limit,category:limit,). All the rest of the rows will be lines containing transactions, with one transaction per line in the format date,description,category,amount (all as one string).
+As previously stated, once a current state is saved, a new file of the users choice of name will be created and its first row will be an ordered list of the budget limit (category:limit,category:limit,). All the rest of the rows will be lines containing transactions, with one transaction per line in the format "date,description,category,amount" (all as one string).
